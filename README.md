@@ -16,17 +16,3 @@ Me interesan el desarrollo de software, las bases de datos y las redes informát
   <img src="./tech-marquee.svg" alt="Java, JavaScript, HTML, CSS, React, Angular, Node.js, Express, Flutter, Ionic, PostgreSQL, MySQL, Firebase, GitHub y VS Code" width="100%"/>
 </p>
 
-## Lo que hago
-
-- **Web:** aplicaciones con React y Angular
-- **Backend:** APIs REST con Node.js y Express
-- **Móvil:** aplicaciones con Flutter e Ionic
-- **Datos:** PostgreSQL, MySQL y Firebase
-
-## Proyecto destacado
-
-**CulturaViva-App** (en desarrollo): plataforma full stack para gestionar eventos culturales urbanos, hecha con React, Node.js, Express y PostgreSQL.
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" alt="" width="100%"/>
-</p>
