@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Cristian%20Qui%C3%B1ones&fontSize=40&fontColor=ffffff&animation=fadeIn" alt="Cristian Quiñones" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Cristian%20Qui%C3%B1ones&fontSize=40&fontColor=ffffff&animation=fadeIn" alt="Cristian Fernando Quiñones Cabezas" width="100%"/>
 </p>
 
 <p align="center">
